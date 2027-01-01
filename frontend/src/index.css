@@ -248,3 +248,126 @@ code, .mono { font-family: "DM Mono", monospace; font-size: 10px; color: #a6cce2
   .risk-details { grid-template-columns: 1fr; }
   .risk-head > div { flex-wrap: wrap; }
 }
+
+
+/* API SENTINEL — CARBON BLACK OPERATIONS CONSOLE */
+:root {
+  color-scheme: dark;
+  --bg: #090b0c;
+  --panel: #111516;
+  --panel-raised: #191e1f;
+  --line: #292f30;
+  --muted: #89938e;
+  --text: #e5e9e6;
+  --blue: #91a99b;
+  --green: #91b49b;
+  --orange: #c5a36a;
+  --red: #c7656c;
+}
+body { background: #090b0c; color: #e5e9e6; }
+.sidebar { background: #0b0e0f; border-color: #252c2a; }
+.brand-mark { color: #b2c5b7; background: #19211d; border: 1px solid #39473e; border-radius: 5px; }
+.brand small, .workspace-label, .sidebar-version { color: #727d76; }
+.workspace-dot, .connection-dot, .live-label i, .refresh-status i { background: #91b49b; box-shadow: none; }
+.nav-item { color: #929c95; border-radius: 4px; }
+.nav-item:hover { background: #171e1b; color: #e5e9e6; }
+.nav-item.selected { color: #e5e9e6; background: #1b2420; box-shadow: inset 2px 0 #91b49b; }
+.nav-item.selected svg, .eyebrow, .text-button { color: #91b49b; }
+.connection, .posture { background: #121a16; border-color: #303c34; border-radius: 4px; }
+.connection small, .posture small { color: #89938e; }
+.topbar { background: #0b0e0f; border-color: #252c2a; }
+.breadcrumb { color: #7d8982; }
+.breadcrumb strong { color: #dce3de; }
+.refresh-status { color: #9ba59e; }
+.icon-button { background: #151a18; border-color: #303936; color: #aeb8b1; border-radius: 4px; }
+.icon-button:hover { color: #fff; border-color: #66776b; }
+.export-button, .primary-button { background: #25332a; color: #dce9df; border: 1px solid #465b4c; border-radius: 4px; }
+.export-button:hover, .primary-button:hover { background: #304437; }
+.avatar { background: #202923; color: #dce9df; border-color: #3b4b40; border-radius: 4px; }
+.page-content { max-width: 1600px; }
+.page-heading h1, .section-title h2 { color: #e5e9e6; font-weight: 560; letter-spacing: -.45px; }
+.page-heading p, .section-title p { color: #89938e; }
+.posture-dot.green { background: #91b49b; box-shadow: none; }
+.posture-dot.red { box-shadow: none; }
+.metric-grid { gap: 8px; }
+.metric-card { min-height: 78px; padding: 12px 13px; background: #111516; border: 1px solid #292f30; border-radius: 4px; box-shadow: none; }
+.metric-icon, .metric-icon.blue { color: #a5b9aa; background: #202923; border-radius: 4px; }
+.metric-icon.green { color: #91b49b; background: #1b2921; }
+.metric-icon.orange { color: #c5a36a; background: #2b261d; }
+.metric-icon.red { color: #c7656c; background: #2b1d20; }
+.metric-copy span { color: #929c95; text-transform: uppercase; letter-spacing: .45px; font: 9px "DM Mono", monospace; }
+.metric-copy strong { color: #e5e9e6; font-size: 21px; font-weight: 500; }
+.metric-copy small { color: #737e77; }
+.metric-arrow { display: none; }
+.panel { background: #111516; border: 1px solid #292f30; border-radius: 4px; box-shadow: none; }
+.panel-heading { padding: 14px 15px 10px; }
+.panel-heading h3, .report-copy h3 { color: #e0e6e1; font-weight: 550; }
+.chart-legend { color: #8b968f; }
+.chart-legend i.normal { background: #91b49b; }
+.chart-legend i.suspicious { background: #c7656c; }
+.text-button:hover { color: #c5d5ca; }
+.donut-center strong { color: #e5e9e6; }
+.donut-center span, .legend div { color: #929c95; }
+.legend b { color: #dce3de; }
+th { color: #7d8982; border-color: #292f30; }
+td { color: #b6c0b9; border-color: #242b28; }
+td strong { color: #e0e6e1; }
+td small { color: #7f8a83; }
+code, .mono { color: #b0c4b5; }
+.clickable-row:hover { background: #1a211d; }
+.row-arrow { color: #78857d; }
+.severity.critical { color: #d77a80; }.severity.critical i { background: #c7656c; box-shadow: none; }
+.severity.high { color: #d18a6d; }.severity.high i { background: #c98262; }
+.severity.medium { color: #c5a36a; }.severity.medium i { background: #c5a36a; }
+.severity.low { color: #91b49b; }.severity.low i { background: #91b49b; }
+.risk-pill { background: #202724; color: #aeb8b1; border-radius: 3px; }
+.risk-pill b { color: #e5e9e6; }
+.risk-pill.low { background: #1b2921; color: #91b49b; }
+.risk-pill.medium { background: #2b261d; color: #c5a36a; }
+.risk-pill.high { background: #30231e; color: #c98262; }
+.risk-pill.critical { background: #2b1d20; color: #d77a80; }
+.method { background: #1c2922; color: #91b49b; border-radius: 3px; }
+.method.post, .method.patch { color: #c5a36a; background: #2b261d; }
+.method.delete { color: #d77a80; background: #2b1d20; }
+.inline-icon svg { color: #91b49b; }
+.sensitivity.high { color: #d77a80; }.sensitivity.medium { color: #c5a36a; }.sensitivity.low { color: #91b49b; }
+.doc-ok { color: #91b49b; }.doc-shadow { color: #c5a36a; }
+.lifecycle { color: #9ba59e; }
+.search-box { border-color: #303936; border-radius: 4px; color: #89938e; background: #0d1110; }
+.search-box input { color: #e5e9e6; }
+.shadow-icon { color: #c5a36a; background: #2b261d; border-radius: 4px; }
+.health-report { background: #111714; }
+.report-symbol { color: #91b49b; background: #1b2921; border-radius: 4px; }
+.report-copy p, .report-recommendations div { color: #9ba59e; }
+.report-recommendations svg { color: #91b49b; }
+.risk-row { border-color: #292f30; }
+.risk-bar { background: #242b28; border-radius: 2px; }
+.risk-bar i { background: #91b49b; }
+.risk-bar i.medium { background: #c5a36a; }.risk-bar i.high { background: #c98262; }.risk-bar i.critical { background: #c7656c; }
+.risk-details strong { color: #7d8982; }
+.risk-details span { color: #aeb8b1; }
+.risk-details span svg { color: #c5a36a; }
+.risk-details div:last-child span svg { color: #91b49b; }
+.empty-state { color: #89938e; }
+.empty-state strong { color: #dce3de; }
+.empty-state span { color: #89938e; }
+.page-footer { color: #737e77; }
+.error-banner { color: #e2a3a2; border-color: #553337; background: #211719; }
+.drawer-backdrop { background: #000b; }
+.investigation-drawer { background: #101514; border-color: #303936; box-shadow: -14px 0 40px #0008; }
+.drawer-header, .detail-block { border-color: #292f30; }
+.investigation-explanation, .detail-block > p { color: #aab4ad; }
+.detail-block pre { border-color: #303936; background: #090d0c; color: #b0c4b5; }
+.request-evidence { border-color: #303936; background: #151b18; border-radius: 4px; }
+.request-evidence small, .detail-meta { color: #89938e; }
+.status-good { color: #91b49b; }.status-bad { color: #d77a80; }
+.login-shell { background: #090b0c; }
+.login-card { background: #111516; border-color: #303936; border-radius: 5px; box-shadow: 0 18px 55px #0008; }
+.login-form label { color: #aeb8b1; }
+.login-form input { background: #090d0c; border-color: #303936; color: #e5e9e6; }
+.login-form input:focus { border-color: #718b79; box-shadow: 0 0 0 2px #91b49b22; }
+.login-foot { border-color: #292f30; color: #89938e; }
+.login-foot svg { color: #91b49b; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
